@@ -1,5 +1,8 @@
 # 1. Record architecture decisions
 
+Status: Accepted
+Date: 2027-01-01
+
 ## Context
 
 PatchDojo will accumulate a series of non-obvious technical decisions (queueing,

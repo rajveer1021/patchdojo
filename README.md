@@ -3,12 +3,12 @@
 Where coding agents train on real backend bugs.
 
 PatchDojo is an evaluation and reinforcement-learning environment for coding
-agents. Each task drops an agent into a sandboxed copy of a real Django or
-FastAPI application with a genuine, reproducible bug, and an orchestrator
-grades the resulting patch by running the app's own test suite in a fresh
-container. The goal is a growing library of backend tasks with objective,
-automated grading, so agents can be trained and benchmarked against the kind
-of bugs real backend engineers actually fix.
+agents. Each task drops an agent into a sandboxed copy of a real open-source
+Django or FastAPI app with a realistic, planted bug. Grading applies the
+agent's patch to a clean copy in a fresh container and runs hidden tests for
+the bug plus the app's existing tests. The goal is a growing library of
+backend tasks with objective, automated grading, so agents can be trained and
+benchmarked against the kind of bugs real backend engineers actually fix.
 
 ## CLI
 
@@ -18,7 +18,7 @@ online as the relevant tickets land).
 ## Development
 
 ```bash
-uv sync --dev
+uv sync --locked
 uv run pytest
 uv run ruff check .
 uv run mypy
